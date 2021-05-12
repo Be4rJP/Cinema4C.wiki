@@ -29,7 +29,7 @@ or
 ```yaml
 softdepend: [Cinema4C]
 ```
-
+example:
 ```yaml
 name: ExamplePlugin
 version: 1.0
