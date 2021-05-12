@@ -1,7 +1,7 @@
 ## Install as dependency
 
 ### Step 1 - Maven
-Add this to your maven pom.xml
+pom.xmlに以下を追加します
 ```xml
 <repositories>
     <repository>
@@ -21,7 +21,7 @@ Add this to your maven pom.xml
 ```
 
 ### Step 2
-Now add this line to your "plugin.yml":
+"plugin.yml"に次の行のいづれかを追加します
 ```yaml
 depend: [Cinema4C]
 ```
