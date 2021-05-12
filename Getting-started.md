@@ -21,7 +21,7 @@ pom.xmlに以下を追加します
 ```
 
 ### Step 2
-"plugin.yml"に次の行のいづれかを追加します
+"plugin.yml"に次の行のいずれかを追加します
 ```yaml
 depend: [Cinema4C]
 ```
