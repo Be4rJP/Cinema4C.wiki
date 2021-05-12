@@ -55,5 +55,6 @@ track-data:
     - '[60] <TestPlugin>say'
     - '[100] <TestPlugin>say'
 ```
-このデータは再生開始から60Tickと100Tick目で「TestPlugin」という名前で登録した拡張機能のコマンドを実行します
+このデータは再生開始から60Tickと100Tick目で「TestPlugin」という名前で登録した拡張機能のコマンドを実行します。
+
 つまり、60Tickと100Tick目でプレイヤーに「Hello World!」というメッセージが表示されることになります
